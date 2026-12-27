@@ -206,3 +206,12 @@ Star the repo if you find it useful!
 **Made for network engineers, platform architects, and infrastructure teams evaluating global load balancing and application delivery infrastructure.**  
 
 Let's make load balancing choices more open, GSLB-aware, and honestly scoped.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Global-Load-Balancing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Global-Load-Balancing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Global-Load-Balancing_growth.svg">
+  </picture>
+</a>
