@@ -1,9 +1,16 @@
-# Awesome-Global-Load-Balancing
-<<<<<<< HEAD
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Global Load Balancing Banner" width="100%"/>
+</p>
 
-=======
->>>>>>> 6caa60ba604e39828beefbc62e65e2b87485c98e
-## Top Global Load Balancing Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌐 Awesome-Global-Load-Balancing
+
+## 🚀 Top Global Load Balancing Ecosystem
 
 
 
@@ -43,101 +50,55 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global load balancer market (including GSLB and cloud load balancing) is valued at **$8.68B–$9.36B in 2026** (up from $7.0B–$8.06B in 2025, growing at ~13%–16% CAGR), while the traditional Application Delivery Controller (ADC) segment accounts for **$3.7B–$5.65B**. The sector is **concentrated at the top and fragmented beneath**: a few established giants (F5, NetScaler, Akamai, hyperscalers) control over 50% of enterprise spend, while a long tail of specialized, edge, and open-source vendors compete for cloud-native and mid-market workloads.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Load Balancing](https://www.cloudflare.com/load-balancing/)**  
-
-  **DNS-based global load balancing on Cloudflare's anycast network**—pricing is base fee plus usage. **Base fee (Free/Pro/Business)**: **$5/month for up to 2 origin servers**; additional origins up to 20 at **$5/month each**. **Usage**: **first 500,000 DNS queries free**, then **$0.50 per additional 500,000 queries**. **Geo-routing**: **$10/month** for global traffic routing based on geolocation. **Health checks**: every **60 seconds included**; **30 seconds adds $10/month**; **15 seconds adds $15/month**. **Health check locations**: **1 location included**; up to 3 adds **$10/month**; up to 5 adds **$15/month**. **Enterprise**: custom pricing with health checks from every Cloudflare data center . **Best for**: Cloudflare customers wanting DNS-based global load balancing with granular health-check configuration—accepting per-origin and per-query pricing.
-
-
-
-- **[AWS Elastic Load Balancing](https://aws.amazon.com/elasticloadbalancing/)**  
-
-  **Four load balancer types with pay-as-you-go pricing**—Application Load Balancer (ALB), Network Load Balancer (NLB), Gateway Load Balancer (GWLB), and Classic Load Balancer. **ALB/NLB/GWLB**: charged per hour (partial hours billed as full) plus **Load Balancer Capacity Units (LCUs)** consumed per hour. **LCU dimensions**: new connections per second (**25 LCUs per second**), active connections per minute (**3,000 LCUs per minute**), processed bytes per hour (**1 GB per LCU** for EC2/container/IP targets; **0.4 GB per LCU** for Lambda), and rule evaluations (first 10 free; **2.00 LCU** for rule evaluations beyond 10) . **Classic Load Balancer**: hourly charge plus **GB data processed**. **Free tier**: new AWS customers get **750 hours/month** (Classic + ALB combined), **15 GB** Classic data processing, and **15 ALB LCUs** . **Data transfer charges** apply separately. **Best for**: AWS-native teams wanting managed load balancing with granular LCU-based pricing—accepting that costs scale with connection volume, bandwidth, and rule complexity.
-
-
-
-- **[F5 BIG-IP Global Traffic Manager (GTM)](https://www.f5.com/products/big-ip/global-traffic-manager)**  
-
-  **DNS-based GSLB that distributes traffic across global data centers**—uses load balancing algorithms, topology-based routing, and iRules to control traffic according to business policies, data center conditions, network conditions, and application performance . **Dynamic ratio load balancing**: solves the "winner takes all" problem by distributing traffic proportionally to site performance and capacity. **Topology-based routing**: uses IP geolocation (Quova database) to send clients to the nearest data center. **Hops mode**: uses traceroute to send clients to the data center with the fewest router hops from their LDNS . **Infrastructure monitoring**: collects performance and availability metrics from data centers, ISP connections, servers, and caches—with pre-defined health monitors for **18+ application types** including SAP, Oracle, LDAP, and MySQL . **AutoDiscovery**: retrieves configuration from distributed BIG-IP systems without duplicate configuration. **Best for**: enterprises with distributed data centers needing sophisticated, policy-driven GSLB—accepting F5's enterprise licensing and operational complexity.
+| Product | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Elastic Load Balancing](https://aws.amazon.com/elasticloadbalancing/)** | **$128.73B** FY25 revenue (~$184B Q3 2026 run rate, AWS) | **$0.0225/hr** (ALB) + $0.008/LCU-hr; data transfer separate | **12-month Free Tier**: 750 hrs/month (Classic + ALB combined), 15 GB Classic data processing, and 15 ALB LCUs | AWS-native teams wanting managed load balancing with granular LCU-based pricing |
+| **[Avi Load Balancer (VMware NSX ALB)](https://avinetworks.com/)** | **$106.5B** FY26 revenue (Broadcom) | **~$0.30+/hr** (BYOL/CSP) via Service Units (SUs) & VCF bundles | **30-day** built-in Evaluation (20 Service Units) or **90-day** Broadcom Support Portal trial | VMware-centric organizations wanting software-defined LB integrated with NSX-T |
+| **[Citrix ADC (NetScaler)](https://www.citrix.com/products/citrix-adc/)** | **$16.5B** Citrix buyout (Cloud Software Group, private) | **~$0.30+/hr** (VPX on AWS Marketplace) or annual enterprise subscription | **30-day** evaluation / PoC license (NetScaler VPX Express) via Citrix/NetScaler portal | Enterprises already invested in Citrix ADC wanting integrated GSLB |
+| **[Akamai Global Traffic Management (GTM)](https://www.akamai.com/products/global-traffic-management)** | **$4.45B** FY26E revenue ($4.21B FY25) | **Annual enterprise contract** (per-DC GTM failover & weighted routing modules) | **Scoped PoC trial** (time-bound technical evaluation provisioned via Akamai Sales) | Enterprises wanting GSLB backed by Akamai's global network and 100% uptime SLA |
+| **[F5 BIG-IP Global Traffic Manager (GTM)](https://www.f5.com/products/big-ip/global-traffic-manager)** | **$3.42B** FY26 revenue ($3.09B FY25) | **~$0.45+/hr** (BIG-IP VE on AWS Marketplace) or 1–3 yr subscription | **30-day** free trial for BIG-IP VE via MyF5 portal (1 Mbps throughput cap for lab testing) | Enterprises with distributed data centers needing policy-driven GSLB |
+| **[NGINX Plus](https://www.nginx.com/products/nginx/)** | **$3.42B** FY26 revenue (F5, Inc.) | **$2,500/year** per instance (or **$0.25/hr** + $0.01/NCU-hr on Azure) | **30-day** free evaluation trial directly from F5 NGINX or via AWS/Azure Marketplaces | Organizations invested in NGINX wanting commercial support and active health checks |
+| **[Cloudflare Load Balancing](https://www.cloudflare.com/load-balancing/)** | **$2.7B+** TTM revenue ($2.17B FY25) | **$5/month** add-on (up to 2 origins, 500k free DNS queries; +$10/mo geo-routing) | **Free DNS Plan** (basic round-robin A/AAAA DNS records; no active health checks or intelligent failover) | Cloudflare customers wanting low-cost, anycast DNS-based GSLB |
+| **[Kemp LoadMaster](https://kemptechnologies.com/)** | **$800M+** ARR (Progress Software) | **~$1,500–$1,800** entry virtual license (GSLB requires Enterprise Plus) | **Free forever** Virtual LoadMaster (throughput-capped for dev/QA) + **30-day** commercial trial | Organizations wanting a mature ADC with GSLB and ModSecurity WAF in one platform |
+| **[Fastly](https://www.fastly.com/)** | **$746M** FY26E revenue ($624M FY25) | **$50/month** minimum usage-based (or **$1,500/mo** Basic package for 100M reqs) | **Free Developer Account** (recurring monthly allowance: ~100–200 GB bandwidth & 1M–2M requests) | Teams on Fastly wanting load balancing integrated with edge caching and compute |
+| **[HAProxy Enterprise](https://www.haproxy.com/enterprise)** | **~$21M–$23M** est. revenue (HAProxy Technologies, private) | **$0.35/hour** on Azure (+ infra costs) or annual per-instance subscription | **7-day** free trial on AWS Marketplace (full enterprise features, no throughput caps) | Organizations wanting high-performance HAProxy with GSLB and 24/7 support |
 
 
 
-- **[HAProxy Enterprise](https://www.haproxy.com/enterprise)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Enterprise edition of HAProxy with GSLB and advanced traffic management**—runs on Azure at **$0.35/hour plus Azure infrastructure costs** . **Capabilities**: high-performance load balancing for HTTP, TCP, UDP, QUIC, MQTT, gRPC, FastCGI, and FIX; SSL/TLS termination with **2 million RPS on a single Azure Arm-based instance**; **VRRP high availability**; **global server load balancing (GSLB)**; route health injection (RHI); zero-downtime dynamic updates . **Security modules** (WAF, bot management) available on request—not included in public cloud images from version 3.4 onward. **HAProxy Fusion Control Plane** provides full-lifecycle management, observability, and automation across multi-cluster, multi-cloud deployments. **Best for**: organizations wanting enterprise-grade HAProxy with GSLB and support—accepting that GSLB and security modules require the enterprise edition.
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+  **Extensible, memory-safe reverse proxy & load balancer with automatic HTTPS**—supports active/passive health checks, weighted/round-robin/least-conn policies, and dynamic JSON config API. **Best for**: modern teams wanting zero-config TLS and clean reverse-proxy load balancing.
 
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+  **Cloud-native application proxy and ingress controller**—automatically discovers services (Kubernetes, Docker, Consul) and routes HTTP/TCP/UDP traffic with health checks, weighted load balancing, and middleware. **Best for**: containerized and Kubernetes environments needing dynamic service discovery.
 
-
-- **[NGINX Plus](https://www.nginx.com/products/nginx/)**  
-
-  **Commercial application delivery platform with load balancing, caching, and monitoring**—runs on Azure with **Standard V3 plan** pricing: **$0.25/hour fixed deployment** plus **$0.01 per NCU per hour** (230 NCUs in example = $2.30/hour) plus **$0.01 per GB data processing** . **Regional tiers**: Tier 1 (East US 2, North Europe) at **$0.008/NCU-hour**; Tier 2 at **$0.01064/NCU-hour**; Tier 3 at **$0.01328/NCU-hour**. **WAF** adds cost: Tier 1 **$0.0144/NCU-hour** with fixed deployment **$0.45/hour** (vs. $0.25 without WAF) . **Best for**: organizations already invested in NGINX wanting commercial support, active health checks, and advanced monitoring—accepting NCU-based pricing that scales with traffic.
-
-
-
-- **[Avi Load Balancer (VMware NSX Advanced Load Balancer)](https://avinetworks.com/)**  
-
-  **Software-defined load balancing with multi-cloud, WAF, and analytics**—built on software-defined principles separating data plane (Service Engines) from control plane (Controllers) . **Deployment**: centrally managed pool of load balancing resources on commodity x86 servers, VMs, or containers—scales without managing disparate appliances. **Editions**: **Enterprise with Cloud Services** (all features + SaaS-delivered cloud services), **Enterprise** (load balancer, GSLB, WAF, container ingress), and **Basic** (restricted features, replacement for NSX LB) . **GSLB**: included in Enterprise edition. **WAF**: included in Enterprise edition. **Analytics**: Health score rates application health out of 100 . **Critical caveats from Gartner reviews**: "bug heavy"—each OS upgrade introduces bugs; analytics can overwhelm the system; price "gone through the roof" with VMware acquisition; integration with other VMware products is complex . **Best for**: VMware-centric organizations wanting software-defined load balancing integrated with NSX-T—accepting documented bug and pricing concerns.
-
-
-
-- **[Kemp LoadMaster](https://kemptechnologies.com/)**  
-
-  **Application delivery controller with load balancing, WAF, and GSLB**—available as virtual, hardware, or cloud appliance . **GSLB**: enabled via **Enterprise Plus licenses**—provides multi-data-center and multi-cloud resilience by routing traffic across geographically distributed locations . **Security**: WAF built on **ModSecurity** core rule set (same as Amazon and Google WAFs)—protects against OWASP Top 10; supports LDAP, RADIUS, SAML, OIDC, and multi-factor authentication; **zero-trust access gateway** built from layered features (GSLB IP reputation blocking, WAF, content rules, rate limiting) . **High availability**: active-passive pair with bidirectional configuration sync. **LoadMaster 360**: single dashboard across on-prem, cloud, and hybrid estates . **Best for**: organizations wanting a mature ADC with GSLB and WAF in one platform—accepting that GSLB requires Enterprise Plus licensing.
-
-
-
-- **[Citrix ADC (NetScaler)](https://www.citrix.com/products/citrix-adc/)**  
-
-  **Application delivery controller with load balancing, GSLB, and security**—virtual servers (VIPs) abstract servers; services represent applications on servers; monitors track service availability . **Load balancing virtual servers**: receive and redirect requests to appropriate servers based on configured algorithms. **Multiple virtual servers** can share the same VIP address but different ports/protocols. **Persistence**: can maintain source IP-based persistence—directing all requests from a specific IP to the same server . **Best for**: enterprises already invested in Citrix ADC wanting load balancing integrated with their existing ADC estate.
-
-
-
-- **[Fastly](https://www.fastly.com/)**  
-
-  **Edge cloud platform with load balancing capabilities**—network services packages from **Basic (100M requests/month)** to **Ultimate (5B requests/month)** . **Health checks**: **1 health check every 5 minutes** on Basic/Starter/Advantage; **4 checks per minute** on Ultimate. **Backends**: 50 (Basic), 100 (Starter), 200 (Advantage), 400 (Ultimate). **mTLS**: 2 domains (Basic), unlimited (Starter+). **Fastly TLS**: 20 domains (Basic) to 150 domains (Ultimate) . **Best for**: teams already on Fastly wanting load balancing integrated with edge caching and compute—accepting that Fastly is a CDN-first platform, not a dedicated GSLB product.
-
-
-
-- **[Akamai Global Traffic Management (GTM)](https://www.akamai.com/products/global-traffic-management)**  
-
-  **DNS-based GSLB leveraging Akamai's global cloud platform**—policy-based load balancing that responds to real-time internet conditions to minimize latency . **Load balancing types**: mapping by geography, CIDRs, and ASNs; weighted random load balancing; **performance-based load balancing**; and **performance-based load balancing with load feedback** (routes to nearest data center with most available utilization) . **EDNS standard**: precisely and dynamically maps end users to nearest data centers. **Failover**: directs requests to alternate location upon primary site failure—even across providers. **SLA**: **100% uptime SLA guarantee**, even during DDoS events. **CLI**: extensible toolkit for managing GTM configurations from the command line . **Best for**: enterprises wanting GSLB backed by Akamai's global network and real-time internet intelligence—accepting Akamai's enterprise pricing.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[HAProxy (open source)](https://github.com/haproxy/haproxy)**  
-
-  **The world's fastest and most widely used software load balancer**—high-performance TCP/HTTP load balancing, SSL/TLS termination, content switching, and health checks. **GSLB**: **not included in the open-source edition**—requires HAProxy Enterprise . **High availability**: VRRP keepalived integration for active-passive failover. **Best for**: teams wanting the most performant open-source proxy for local load balancing—accepting that GSLB, WAF, and enterprise support require the commercial edition.
-
-
-
-- **[NGINX (open source)](https://github.com/nginx/nginx)**  
-
+- **[NGINX (open source)](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   **Open-source reverse proxy and load balancer**—HTTP/TCP/UDP load balancing, caching, SSL termination, and basic health checks. **Active health checks**: **not included in open-source NGINX**—requires NGINX Plus. **Best for**: teams wanting a proven, lightweight reverse proxy for local load balancing—accepting that active health checks and advanced monitoring require the commercial edition.
 
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+  **High-performance C++ edge and service proxy**—built for cloud-native architectures with advanced L7 load balancing, circuit breaking, outlier detection, and xDS dynamic configuration. **Best for**: service meshes and distributed microservices needing fine-grained traffic control.
 
-
-- **[CoreDNS](https://github.com/coredns/coredns)**  
-
+- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   **DNS server with plugin-based architecture**—can be extended for GSLB-style routing using plugins like `health`, `loadbalance`, and custom middleware. **Best for**: teams wanting to build custom DNS-based global load balancing on open-source infrastructure—accepting that you must implement health-check logic and geo-routing yourself.
 
+- **[HAProxy (open source)](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+  **The world's fastest and most widely used software load balancer**—high-performance TCP/HTTP load balancing, SSL/TLS termination, content switching, and health checks. **GSLB**: **not included in the open-source edition**—requires HAProxy Enterprise. **High availability**: VRRP keepalived integration for active-passive failover. **Best for**: teams wanting the most performant open-source proxy for local load balancing—accepting that GSLB, WAF, and enterprise support require the commercial edition.
 
+- **[Keepalived](https://github.com/acassen/keepalived)** [![GitHub stars](https://img.shields.io/github/stars/acassen/keepalived?style=social&color=white)](https://github.com/acassen/keepalived/stargazers)  
+  **VRRP implementation for Linux**—provides high availability and failover for load balancers and services, plus LVS (IPVS) health checking. **Best for**: teams building HA load balancer pairs with open-source tools—often paired with HAProxy or NGINX.
 
-- **[PowerDNS](https://github.com/PowerDNS/pdns)**  
-
+- **[PowerDNS](https://github.com/PowerDNS/pdns)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
   **Authoritative DNS server with scripting capabilities**—can be combined with GeoIP backends and health-check scripts for custom GSLB. **Best for**: teams wanting a programmable DNS foundation for custom global traffic management—accepting that GSLB logic is built on top, not built in.
 
-
-
-- **[Keepalived](https://github.com/acassen/keepalived)**  
-
-  **VRRP implementation for Linux**—provides high availability and failover for load balancers and services. **Best for**: teams building HA load balancer pairs with open-source tools—often paired with HAProxy or NGINX.
+- **[gobetween](https://github.com/yyyar/gobetween)** [![GitHub stars](https://img.shields.io/github/stars/yyyar/gobetween?style=social&color=white)](https://github.com/yyyar/gobetween/stargazers)  
+  **Modern, minimalist L4 TCP/UDP load balancer in Go**—supports dynamic service discovery, health checks, and REST API configuration. **Best for**: lightweight TCP/UDP load balancing without heavy operational overhead.
 
 
 
@@ -215,3 +176,16 @@ Let's make load balancing choices more open, GSLB-aware, and honestly scoped.
     <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Global-Load-Balancing_growth.svg">
   </picture>
 </a>
+
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Load-Balancing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Load-Balancing&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global Load Balancing**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
