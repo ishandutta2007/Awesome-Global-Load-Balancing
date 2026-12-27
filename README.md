@@ -73,31 +73,31 @@ The global load balancer market (including GSLB and cloud load balancing) is val
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   **Extensible, memory-safe reverse proxy & load balancer with automatic HTTPS**—supports active/passive health checks, weighted/round-robin/least-conn policies, and dynamic JSON config API. **Best for**: modern teams wanting zero-config TLS and clean reverse-proxy load balancing.
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   **Cloud-native application proxy and ingress controller**—automatically discovers services (Kubernetes, Docker, Consul) and routes HTTP/TCP/UDP traffic with health checks, weighted load balancing, and middleware. **Best for**: containerized and Kubernetes environments needing dynamic service discovery.
 
-- **[NGINX (open source)](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[NGINX (open source)](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   **Open-source reverse proxy and load balancer**—HTTP/TCP/UDP load balancing, caching, SSL termination, and basic health checks. **Active health checks**: **not included in open-source NGINX**—requires NGINX Plus. **Best for**: teams wanting a proven, lightweight reverse proxy for local load balancing—accepting that active health checks and advanced monitoring require the commercial edition.
 
-- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   **High-performance C++ edge and service proxy**—built for cloud-native architectures with advanced L7 load balancing, circuit breaking, outlier detection, and xDS dynamic configuration. **Best for**: service meshes and distributed microservices needing fine-grained traffic control.
 
-- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
+- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub_Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   **DNS server with plugin-based architecture**—can be extended for GSLB-style routing using plugins like `health`, `loadbalance`, and custom middleware. **Best for**: teams wanting to build custom DNS-based global load balancing on open-source infrastructure—accepting that you must implement health-check logic and geo-routing yourself.
 
-- **[HAProxy (open source)](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy (open source)](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   **The world's fastest and most widely used software load balancer**—high-performance TCP/HTTP load balancing, SSL/TLS termination, content switching, and health checks. **GSLB**: **not included in the open-source edition**—requires HAProxy Enterprise. **High availability**: VRRP keepalived integration for active-passive failover. **Best for**: teams wanting the most performant open-source proxy for local load balancing—accepting that GSLB, WAF, and enterprise support require the commercial edition.
 
-- **[Keepalived](https://github.com/acassen/keepalived)** [![GitHub stars](https://img.shields.io/github/stars/acassen/keepalived?style=social&color=white)](https://github.com/acassen/keepalived/stargazers)  
+- **[Keepalived](https://github.com/acassen/keepalived)** [![GitHub_Stars](https://img.shields.io/github/stars/acassen/keepalived?style=social&color=white)](https://github.com/acassen/keepalived/stargazers)  
   **VRRP implementation for Linux**—provides high availability and failover for load balancers and services, plus LVS (IPVS) health checking. **Best for**: teams building HA load balancer pairs with open-source tools—often paired with HAProxy or NGINX.
 
-- **[PowerDNS](https://github.com/PowerDNS/pdns)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
+- **[PowerDNS](https://github.com/PowerDNS/pdns)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
   **Authoritative DNS server with scripting capabilities**—can be combined with GeoIP backends and health-check scripts for custom GSLB. **Best for**: teams wanting a programmable DNS foundation for custom global traffic management—accepting that GSLB logic is built on top, not built in.
 
-- **[gobetween](https://github.com/yyyar/gobetween)** [![GitHub stars](https://img.shields.io/github/stars/yyyar/gobetween?style=social&color=white)](https://github.com/yyyar/gobetween/stargazers)  
+- **[gobetween](https://github.com/yyyar/gobetween)** [![GitHub_Stars](https://img.shields.io/github/stars/yyyar/gobetween?style=social&color=white)](https://github.com/yyyar/gobetween/stargazers)  
   **Modern, minimalist L4 TCP/UDP load balancer in Go**—supports dynamic service discovery, health checks, and REST API configuration. **Best for**: lightweight TCP/UDP load balancing without heavy operational overhead.
 
 
